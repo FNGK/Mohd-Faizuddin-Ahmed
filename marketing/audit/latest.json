@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:15:21",
+  "generated_at": "2026-12-07T12:29:07",
   "verdict": "action_required",
   "checks_run": 10,
   "findings_count": 3,
@@ -8,10 +8,10 @@
       "check": "cadence",
       "severity": "high",
       "confidence": "CONFIRMED",
-      "summary": "No shipped piece logged in 76 days (last 2026-09-21).",
+      "summary": "No shipped piece logged in 77 days (last 2026-09-21).",
       "evidence": {
         "last_shipped": "2026-09-21",
-        "days_idle": 76,
+        "days_idle": 77,
         "threshold": 3,
         "source": "marketing/LOG.md"
       },
@@ -21,10 +21,10 @@
       "check": "metrics_fresh",
       "severity": "medium",
       "confidence": "PLAUSIBLE",
-      "summary": "METRICS.md last updated 62 days ago (2026-10-05).",
+      "summary": "METRICS.md last updated 63 days ago (2026-10-05).",
       "evidence": {
         "last_row": "2026-10-05",
-        "days_stale": 62,
+        "days_stale": 63,
         "threshold": 8,
         "source": "marketing/METRICS.md"
       },
